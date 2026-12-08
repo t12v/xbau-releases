@@ -1,4 +1,13 @@
 
+## [2.2.8](https://github.com/ContinuousSecurityTooling/keycloak-auditor/compare/v2.2.7...v2.2.8) (2026-12-08)
+
+### Features
+
+* **Standard:** Update in Xbau Standard ([f64f11d](https://github.com/ContinuousSecurityTooling/keycloak-auditor/commit/f64f11da70798b9776a5235755dc72279d4eb485))
+
+
+
+
 ## [2.2.7](https://github.com/ContinuousSecurityTooling/keycloak-auditor/compare/v2.2.6...v2.2.7) (2026-11-25)
 
 ### Features
