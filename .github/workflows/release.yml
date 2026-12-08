@@ -146,8 +146,9 @@ jobs:
 
       - name: Deploy Maven package
         env:
-          MAVEN_USERNAME: x-access-token
-          MAVEN_PASSWORD: ${{ steps.app-token.outputs.token }}
+          # GitHub Packages rejects GitHub App installation tokens (401); use GITHUB_TOKEN (packages: write)
+          MAVEN_USERNAME: ${{ github.actor }}
+          MAVEN_PASSWORD: ${{ secrets.GITHUB_TOKEN }}
         run: |
           (cd packages/maven && ./mvnw -B -ntp clean deploy -DskipTests)
 
